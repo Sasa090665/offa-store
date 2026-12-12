@@ -24,7 +24,7 @@ const supabaseClient = window.supabase.createClient(
 // WHATSAPP SETTINGS
 // =================================
 
-const WHATSAPP_NUMBER = "201213266416";
+const WHATSAPP_NUMBER = "201124419548";
 
 
 // =================================
