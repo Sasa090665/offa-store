@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+
+    <title>OFFA STORE | Online Shopping</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="container nav-container">
+
+            <a href="#" class="logo">
+                OFFA<span>STORE</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#home">الرئيسية</a>
+                <a href="#products">المنتجات</a>
+                <a href="#about">من نحن</a>
+                <a href="#contact">تواصل معنا</a>
+            </nav>
+
+            <button class="cart-btn" id="cartBtn">
+                🛒
+                <span id="cartCount">0</span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="container hero-content">
+
+            <div class="hero-text">
+
+                <span class="hero-tag">
+                    WELCOME TO OFFA STORE
+                </span>
+
+                <h1>
+                    YOUR STYLE.
+                    <br>
+                    YOUR <span>CHOICE.</span>
+                </h1>
+
+                <p>
+                    اكتشف أحدث المنتجات واختار ستايلك
+                    مع OFFA STORE.
+                </p>
+
+                <a href="#products" class="main-btn">
+                    تسوق الآن
+                </a>
+
+            </div>
+
+            <div class="hero-decoration">
+                <span>OFFA</span>
+                <span>STORE</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRODUCTS SECTION -->
+
+    <section class="products-section" id="products">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>OUR COLLECTION</span>
+
+                <h2>منتجاتنا</h2>
+
+                <p>اختار المنتج اللي يناسبك</p>
+
+            </div>
+
+
+            <!-- SEARCH -->
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="ابحث عن منتج..."
+                >
+
+                <button id="searchBtn">
+                    بحث
+                </button>
+
+            </div>
+
+
+            <!-- CATEGORIES -->
+
+            <div class="categories" id="categories">
+
+                <button
+                    class="category-btn active"
+                    data-category="all"
+                >
+                    الكل
+                </button>
+
+                <button
+                    class="category-btn"
+                    data-category="poncho"
+                >
+                    شالات
+                </button>
+
+                <button
+                    class="category-btn"
+                    data-category="sets"
+                >
+                    أطقم
+                </button>
+
+            </div>
+
+
+            <!-- PRODUCTS GRID -->
+
+            <div class="products-grid" id="productsGrid">
+
+                <!-- Products loaded using JavaScript -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CART SECTION -->
+
+    <div class="cart-overlay" id="cartOverlay">
+
+        <div class="cart-panel">
+
+
+            <!-- CART HEADER -->
+
+            <div class="cart-header">
+
+                <h2>سلة المشتريات</h2>
+
+                <button id="closeCart">
+                    ✕
+                </button>
+
+            </div>
+
+
+            <!-- CART ITEMS -->
+
+            <div class="cart-items" id="cartItems">
+
+                <p class="empty-cart">
+                    السلة فارغة حالياً
+                </p>
+
+            </div>
+
+
+            <!-- CART FOOTER -->
+
+            <div class="cart-footer">
+
+                <div class="cart-total">
+
+                    <span>الإجمالي:</span>
+
+                    <strong id="cartTotal">
+                        0 ج.م
+                    </strong>
+
+                </div>
+
+                <button
+                    class="checkout-btn"
+                    id="checkoutBtn"
+                >
+                    إتمام الطلب
+                </button>
+
+            </div>
+
+
+            <!-- CUSTOMER ORDER FORM -->
+
+            <form id="orderForm" hidden>
+
+                <h3>بيانات التوصيل</h3>
+
+                <label for="orderName">
+                    الاسم بالكامل
+                </label>
+
+                <input
+                    type="text"
+                    id="orderName"
+                    placeholder="اكتب اسمك"
+                    autocomplete="name"
+                    required
+                >
+
+
+                <label for="orderPhone">
+                    رقم الموبايل
+                </label>
+
+                <input
+                    type="tel"
+                    id="orderPhone"
+                    placeholder="01xxxxxxxxx"
+                    pattern="01[0-9]{9}"
+                    maxlength="11"
+                    inputmode="numeric"
+                    autocomplete="tel"
+                    required
+                >
+
+
+                <label for="orderAddress">
+                    عنوان التوصيل بالتفصيل
+                </label>
+
+                <textarea
+                    id="orderAddress"
+                    placeholder="المحافظة، المدينة، الشارع، رقم العقار..."
+                    autocomplete="street-address"
+                    required
+                ></textarea>
+
+
+                <button
+                    type="submit"
+                    class="checkout-btn"
+                >
+                    تأكيد الطلب عبر واتساب
+                </button>
+
+
+                <button
+                    type="button"
+                    id="cancelOrderBtn"
+                >
+                    رجوع للسلة
+                </button>
+
+            </form>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section" id="about">
+
+        <div class="container">
+
+            <span>ABOUT OFFA</span>
+
+            <h2>
+                أهلاً بيك في OFFA STORE
+            </h2>
+
+            <p>
+                وجهتك لاختيار منتجات مميزة
+                وتجربة تسوق سهلة وبسيطة.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer" id="contact">
+
+        <div class="container">
+
+            <h2>OFFA STORE</h2>
+
+            <p>
+                YOUR STYLE, YOUR CHOICE.
+            </p>
+
+            <div class="footer-links">
+
+                <a href="#home">الرئيسية</a>
+
+                <a href="#products">المنتجات</a>
+
+                <a href="#contact">تواصل معنا</a>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                © 2026 OFFA STORE. All Rights Reserved.
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- SCRIPTS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
